@@ -1,0 +1,1 @@
+insert into randomguy values(101, "King", "Male");
